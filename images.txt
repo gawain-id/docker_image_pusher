@@ -1,7 +1,13 @@
-#
-postgres:17-alpine
-redis:8-alpine
-nginx:stable-alpine
+## openmetadata
+docker.elastic.co/elasticsearch/elasticsearch:9.3.0
+docker.getcollate.io/openmetadata/server:2.1.0
+docker.getcollate.io/openmetadata/ingestion:2.1.0
+docker.getcollate.io/openmetadata/postgresql:2.1.0
+
+# web server and db 
+#postgres:17-alpine
+#redis:8-alpine
+#nginx:stable-alpine
 
 # pg
 #postgres:17

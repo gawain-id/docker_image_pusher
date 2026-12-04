@@ -1,8 +1,12 @@
+## authentik
+ghcr.io/goauthentik/server:2026.11.0
+postgres:16-alpine
+
 ## openmetadata
-docker.elastic.co/elasticsearch/elasticsearch:9.3.0
-docker.getcollate.io/openmetadata/server:2.1.0
-docker.getcollate.io/openmetadata/ingestion:2.1.0
-docker.getcollate.io/openmetadata/postgresql:2.1.0
+#docker.elastic.co/elasticsearch/elasticsearch:9.3.0
+#docker.getcollate.io/openmetadata/server:2.1.0
+#docker.getcollate.io/openmetadata/ingestion:2.1.0
+#docker.getcollate.io/openmetadata/postgresql:2.1.0
 
 # web server and db 
 #postgres:17-alpine

@@ -1,6 +1,11 @@
+## camel-karavan
+postgres:18.4
+ghcr.io/apache/camel-karavan:4.22.4
+registry:2
+
 ## corteza
 #cortezaproject/corteza:2026.9
-mysql:8.4
+# mysql:8.4
 
 ## oracle db
 #container-registry.oracle.com/database/free:latest

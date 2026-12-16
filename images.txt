@@ -1,7 +1,28 @@
+## texera
+rustfs/rc:v0.1.35
+docker.io/apache/texera-workflow-computing-unit-managing-service:1.3.0-incubating-rc2
+vakamo/lakekeeper:v0.11.0
+groonga/pgroonga:4.0.1-debian-15
+nginx:1.30.5-alpine
+alpine:3.24.2
+docker.io/apache/texera-workflow-execution-coordinator:1.3.0-incubating-rc2
+docker.io/apache/texera-agent-service:1.3.0-incubating-rc2
+alpine:3.19
+docker.io/apache/texera-jupyter:1.3.0-incubating-rc2
+docker.io/apache/texera-access-control-service:1.3.0-incubating-rc2
+docker.io/apache/texera-workflow-compiling-service:1.3.0-incubating-rc2
+rustfs/rustfs:1.0.0
+treeverse/lakefs:1.51
+docker.io/apache/texera-dashboard-service:1.3.0-incubating-rc2
+docker.io/apache/texera-config-service:1.3.0-incubating-rc2
+ghcr.io/berriai/litellm:v1.83.10-stable
+docker.io/apache/texera-notebook-migration-service:1.3.0-incubating-rc2
+docker.io/apache/texera-file-service:1.3.0-incubating-rc2
+
 ## camel-karavan
-postgres:18.4
-ghcr.io/apache/camel-karavan:4.22.4
-registry:2
+#postgres:18.4
+#ghcr.io/apache/camel-karavan:4.22.4
+#registry:2
 
 ## corteza
 #cortezaproject/corteza:2026.9

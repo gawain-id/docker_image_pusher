@@ -1,6 +1,6 @@
 ## corteza
-cortezaproject/corteza:2026.9
-mysql:8.0
+#cortezaproject/corteza:2026.9
+mysql:8.4
 
 ## oracle db
 #container-registry.oracle.com/database/free:latest

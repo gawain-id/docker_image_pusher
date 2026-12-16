@@ -1,5 +1,9 @@
+## corteza
+cortezaproject/corteza:2026.9
+mysql:8.0
+
 ## oracle db
-container-registry.oracle.com/database/free:latest
+#container-registry.oracle.com/database/free:latest
 
 ## dev package
 #docker.io/library/node:24.22.3
